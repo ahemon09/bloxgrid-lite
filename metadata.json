@@ -1,0 +1,6 @@
+{
+  "name": "BloxGrid",
+  "description": "Drag colorful blocks onto the grid, clear lines, and beat 30 levels or play Endless mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
